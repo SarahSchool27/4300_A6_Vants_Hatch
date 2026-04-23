@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"chat.agent.enabled": false,
+		"workbench.colorTheme": "Quiet Light"
+	}
+}
